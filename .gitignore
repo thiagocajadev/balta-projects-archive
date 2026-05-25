@@ -1,0 +1,26 @@
+
+# Environment — never commit secrets
+.env
+.env.*
+
+# AI artifacts — session state, not project logic
+.ai/
+.claude/
+CLAUDE.md
+tmp/
+temp/
+
+# .NET build output — restored via `dotnet restore` + `dotnet build`
+bin/
+obj/
+
+# Visual Studio / VS Code — machine-specific, not project logic
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# React / Node — restored via `npm install`
+node_modules/

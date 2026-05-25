@@ -1,0 +1,36 @@
+# Nome da ação a ser executada
+name: Build and deploy package
+
+# Onde será executado
+on: 
+  push:
+    branches:
+      - main 
+
+# Em cima de qual S.O. será executado
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    # Passos para execução
+    steps:
+      - uses: actions/checkout@main
+
+      - name: Set up .NET Core
+        uses: actions/setup-dotnet@v2
+        with:
+          dotnet-version: '7.0.x' # Instala a versão do .NET
+
+      - name: Build with dotnet
+        run: dotnet build --configuration Release # Cria uma build com a versão de Release
+
+      - name: Run test
+        run: dotnet test # Executa o teste da aplicação. Se houver falha, encerra a execução
+
+      - name: Create the package
+        run: dotnet pack --configuration Release # Cria o pacote com a versão de Release
+
+      - name: Publish # Publica o pacote no GitHub Packages.
+        run: >- # O GITHUB_TOKEN é um token especial para ser usado nos projetos internos do GitHub
+             dotnet nuget push "bin/Release/*.nupkg"
+             -k ${{ secrets.CLASSIC_GITHUB_TOKEN }} -s https://nuget.pkg.github.com/thiagokj/index.json

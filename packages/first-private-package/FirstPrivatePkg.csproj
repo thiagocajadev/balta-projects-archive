@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <PackageId>FirstPrivatePkgExample</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Thiago</Authors>
+    <Company>student</Company>
+    <PackageDescription>Pacote para aprendizado e exemplo</PackageDescription>
+    <RepositoryUrl>https://github.com/thiagokj/first-private-package</RepositoryUrl>
+  </PropertyGroup>
+</Project>
