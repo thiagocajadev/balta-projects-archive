@@ -1032,7 +1032,7 @@ Após atualizar os campos diretamente no banco de dados, informando o email como
 
 ### Por enquanto, é isso aí. Bons estudos e bons códigos! 👍
 
-[v2]: https://github.com/thiagokj/TodoNet8v2
+[v2]: https://github.com/thiagocajadev/balta-projects-archive/tree/main/todo-series/TodoNet8v2
 [SecureIdentity]: https://github.com/andrebaltieri/SecureIdentity
 [SendGrid]: https://sendgrid.com/
 [UserSecrets]: https://learn.microsoft.com/pt-br/aspnet/core/security/app-secrets?view=aspnetcore-8.0&tabs=windows

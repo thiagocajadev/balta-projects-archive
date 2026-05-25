@@ -1,7 +1,7 @@
 ﻿# BlogAspNet
 
 Projeto para revisão de conceito e aprendizado,
-continuação do projeto [BlogAspNet](https://github.com/thiagokj/BlogAspNet_Validations)
+continuação do projeto [BlogAspNet](https://github.com/thiagocajadev/balta-projects-archive/tree/main/blog-aspnet/BlogAspNet_Validations_pt1)
 
 Alguns exemplos iniciais sobre Autenticação e Autorização.
 

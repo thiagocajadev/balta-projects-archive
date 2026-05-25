@@ -2,7 +2,7 @@
 
 Projeto para estudo e revisão de conceitos utilizando o EF e Mapeamento Fluente.
 
-[Link](https://github.com/thiagokj/Balta_EntityFramework) para projeto similar com Data Annotations.
+[Link](https://github.com/thiagocajadev/balta-projects-archive/tree/main/fundamentos/Balta_EntityFramework) para projeto similar com Data Annotations.
 
 **FluentMapping** | Forma aprimorada fazer o DE/PARA, o Mapeamento Fluente possui uma separação muito boa do EF do que é o Core da aplicação.
 

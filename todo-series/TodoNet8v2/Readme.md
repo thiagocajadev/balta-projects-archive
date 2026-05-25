@@ -1,6 +1,6 @@
 # Todo NET8 v2 - Minimal API de lista de tarefas
 
-Esse projeto é a continuidade do projeto [v1](https://github.com/thiagokj/TodoNet8v1)
+Esse projeto é a continuidade do projeto [v1](https://github.com/thiagocajadev/balta-projects-archive/tree/main/todo-series/TodoNet8v1)
 
 Vamos implementar as funcionalidades de leitura, alteração e exclusão de tarefas.
 

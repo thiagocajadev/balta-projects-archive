@@ -1,6 +1,6 @@
 # Refatorando com DI, IoC e DIP
 
-Continuação do [projeto](https://github.com/thiagokj/injecao-de-dependencia-conceitual-csharp) de estudos de Inversão de Controle com Injeção de Dependência.
+Continuação do [projeto](https://github.com/thiagocajadev/balta-projects-archive/tree/main/fundamentos/injecao-de-dependencia-conceitual-csharp) de estudos de Inversão de Controle com Injeção de Dependência.
 
 ## Processo de rescrita de código e refatoração
 

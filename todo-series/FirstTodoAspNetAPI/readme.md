@@ -2,7 +2,7 @@
 
 Projeto para revisão de conceitos e aprendizado.
 
-Continuação do projeto [FirstAspNetAPI](https://github.com/thiagokj/FirstAspNetAPI), com introdução ao padrão de arquiterura MVC.
+Continuação do projeto [FirstAspNetAPI](https://github.com/thiagocajadev/balta-projects-archive/tree/main/fundamentos/FirstAspNetAPI), com introdução ao padrão de arquiterura MVC.
 
 ## Requisitos
 

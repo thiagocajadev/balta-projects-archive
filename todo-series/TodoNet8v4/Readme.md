@@ -86,7 +86,7 @@ Testando novamente a rota de criação de tarefa, passando no cabeçalho o token
 
 ### Por enquanto, é isso aí. Bons estudos e bons códigos! 👍
 
-[v3]: https://github.com/thiagokj/TodoNet8v3
+[v3]: https://github.com/thiagocajadev/balta-projects-archive/tree/main/todo-series/TodoNet8v3
 [CreateTodoRoute]: Doc/auth-unauthorized.png
 [AuthWithToken]: Doc/auth-with-token.png
 [AuthOK]: Doc/auth-ok.png

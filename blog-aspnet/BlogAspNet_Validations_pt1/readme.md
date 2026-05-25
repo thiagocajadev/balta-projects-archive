@@ -1,7 +1,7 @@
 ﻿# BlogAspNet MVC
 
 Projeto para revisão de conceito e aprendizado, 
-seguindo a linha de refatoração do projeto [TodoAspNet](https://github.com/thiagokj/FirstTodoAspNetAPI)
+seguindo a linha de refatoração do projeto [TodoAspNet](https://github.com/thiagocajadev/balta-projects-archive/tree/main/todo-series/FirstTodoAspNetAPI)
 
 Alguns exemplos iniciais sobre arquiteturas MVC e MVVM.
 
